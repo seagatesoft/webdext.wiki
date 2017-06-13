@@ -17,24 +17,30 @@ You could download the extension files from http://seagatesoft.com/download/webd
 
 ## Usage
 ### Intelligent extraction
+
+![Intelligent extraction](https://dl.dropboxusercontent.com/s/ylang3qgyi8823r/intellextract.png)
+![Intelligent extraction result](https://dl.dropboxusercontent.com/s/z71ocjprmpstgq0/intellextract-result.png)
+
 1. Open a web page containing list of data records.
 2. Click Webdext icon on the toolbar.
 3. Click  "Intelligent Extract" button, wait for a few seconds.
 4. Extracted data records will be displayed in a new tab.
-5. Intelligent extraction can find more than 1 data region, you could browse it to get your data region of interest.
+5. Intelligent extraction can find more than 1 data region. Use pagination to get your data region of interest.
 6. You can give label to the column and remove unnecessary column.
 7. You can export the data to CSV/JSON format by clicking "Export Data" button.
-8. You can create an XPath wrapper (Webdext will learn the XPath wrapper based on currently displayed data region) and store it for the next usage. You could do it by clicking "Save Extractor" button and then type the name of your extractor. Note that you must keep the original web page tab open to create the wrapper. Extraction using XPath wrapper is faster than extraction using Intelligent Extraction.
+8. You can create an XPath extractor (wrapper) and store it for the next usage. Webdext will learn the XPath extractor based on currently displayed data region. You could do it by clicking "Save Extractor" button and then type the name of your extractor. Note that you must keep the original web page tab open to create the extractor. Extraction using XPath extractor is faster than extraction using Intelligent Extraction.
+
 ### Extraction using existing extractor (wrapper)
-1. Open a web page containing list of data records and using template that can be processed by an existing extractor (wrapper).
+1. Open a web page containing list of data records and using template that can be processed by an existing extractor.
 2. Click Webdext icon on the toolbar.
 3. Click  "Use Existing Extractor" button.
-4. Click "Extract" button below your extractor (wrapper) of choice.
+4. Click "Extract" button below your extractor of choice.
 5. Extracted data records will be displayed in a new tab.
 6. You can export the data to CSV/JSON format by clicking "Export Data" button.
+
 ### Extractors management
 1. Click Webdext icon on the toolbar.
 2. Click  "List of Existing Extractors" button.
 3. List of existing extractors will be displayed on a new tab.
-4. You can view the internal details of an extractor by clicking "Show" button.
-5. You can also delete an extractor and also create a new one manually.
+4. You can view the internal details (XPaths) of an extractor by clicking "Show" button.
+5. You can also delete an extractor and create a new one manually.
