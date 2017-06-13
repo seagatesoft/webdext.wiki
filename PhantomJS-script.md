@@ -14,6 +14,6 @@
 ## Extraction using existing extractor (wrapper)
 `phantomjs wrapperextract.js <wrapper_path> <page_url> <output_path>`
 
-* `wrapper_path`: Path to the wrapper file. You could create it using `[the Chrome extension](https://github.com/seagatesoft/webdext/wiki/Chrome-extension)
+* `wrapper_path`: Path to the wrapper file. You could create it using [the Chrome extension](https://github.com/seagatesoft/webdext/wiki/Chrome-extension)
 * `page_url`: URL of the web page containing list of data records
 * `output_path`: Path to store extraction result (JSON format)
