@@ -1,5 +1,5 @@
 # Installation
-1. Install [PhantomJS](https://phantomjs.org)
+1. Install [PhantomJS](http://phantomjs.org)
 2. Install [NodeJS](https://nodejs.org) and [NPM](https://www.npmjs.com/)
 3. Clone Webdext repository `git clone git@github.com:seagatesoft/webdext.git`
 4. Enter Webdext directory and run `npm install`
