@@ -1,8 +1,9 @@
 # Installation
-1. Install [NodeJS](https://nodejs.org) and [NPM](https://www.npmjs.com/)
-2. Clone Webdext repository `git clone git@github.com:seagatesoft/webdext.git`
-3. Enter Webdext directory and run `npm install`
-4. Run `gulp build-phantom` and the required files will be built into `build` directory
+1. Install [PhantomJS](https://phantomjs.org)
+2. Install [NodeJS](https://nodejs.org) and [NPM](https://www.npmjs.com/)
+3. Clone Webdext repository `git clone git@github.com:seagatesoft/webdext.git`
+4. Enter Webdext directory and run `npm install`
+5. Run `gulp build-phantom` and the required files will be built into `build` directory
 
 # Usage
 ## Intelligent extraction
