@@ -13,7 +13,7 @@ You could download the extension files from http://seagatesoft.com/download/webd
 1. Open `chrome://extensions/` on your Chrome/Chromium
 2. Check "Developer mode" checkbox
 3. Click "Load unpacked extension" button
-4. Browse to the directory where extension files saved and click "Open"
+4. Browse to the directory where the extension files are saved and click "Open"
 
 ## Usage
 ### Intelligent extraction
