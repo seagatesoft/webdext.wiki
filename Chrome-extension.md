@@ -1,6 +1,6 @@
 # Installation
 
-You could download the extension files from http://seagatesoft.com/download/webdext-chrome.tar.gz or build them on your own (see instruction below).
+You could download the extension files from https://www.dropbox.com/s/fb3ska3a9fgxz78/webdext.zip?dl=0 or build them on your own (see instruction below).
 
 ## Build the extension files
 1. Install [NodeJS](https://nodejs.org) and [NPM](https://www.npmjs.com/)
